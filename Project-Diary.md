@@ -3,8 +3,8 @@
 
 ***
 
-**Date:** 24.10.17
-**Time:** 11:00 - 11:30
+**Date:** 24.10.17 </br>
+**Time:** 11:00 - 11:30</br>
 **Location:** Dr. Yehuda Hassin's office at the college
 First meeting with Dr. Yehuda Hassin, Our project Leader advisor. 
 We received a general explanation on the project, including a little background in the biological field.
