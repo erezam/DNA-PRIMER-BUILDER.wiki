@@ -25,3 +25,6 @@ We agreed to meet again after Yehuda would find out more details with Prof. Moti
 
 ***
 
+**Date:** 08.11.17 <br>
+**Time:** 10:00 - 11:30 <br>
+**Location:** Dr. Yehuda Hassin's office at the college <br>
