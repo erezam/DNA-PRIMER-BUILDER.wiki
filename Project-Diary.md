@@ -2,7 +2,7 @@
 ### Here we will write about all our meetings and progress in the project.
 
 ***
-_** -MEETING**_<br>
+_**-MEETING**_<br>
 **Date:** 24.10.17 <br>
 **Time:** 11:00 - 11:30<br>
 **Location:** Dr. Yehuda Hassin's office at the college <br>
