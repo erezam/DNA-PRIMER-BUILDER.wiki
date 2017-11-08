@@ -3,9 +3,9 @@
 
 ***
 
-**Date:** 24.10.17 </br>
-**Time:** 11:00 - 11:30</br>
-**Location:** Dr. Yehuda Hassin's office at the college
+**Date:** 24.10.17 <br>
+**Time:** 11:00 - 11:30<br>
+**Location:** Dr. Yehuda Hassin's office at the college <br>
 First meeting with Dr. Yehuda Hassin, Our project Leader advisor. 
 We received a general explanation on the project, including a little background in the biological field.
 We decided to take the project.
@@ -13,9 +13,9 @@ We decided to take the project.
 ***
 
 
-**Date:** 29.10.17
-**Time:** 13:30 - 14:30
-**Location:** Dr. Yehuda Hassin's office at the college
+**Date:** 29.10.17 <br>
+**Time:** 13:30 - 14:30 <br>
+**Location:** Dr. Yehuda Hassin's office at the college <br>
 
 At this meeting we received additional details about the project.
 Yehuda presented us with the site from which we will draw the relevant information about the DNA.
