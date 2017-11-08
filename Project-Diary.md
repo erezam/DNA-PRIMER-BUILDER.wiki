@@ -19,7 +19,7 @@ _**- MEETING**_<br>
 **Location:** Dr. Yehuda Hassin's office at the college <br>
 
 At this meeting we received additional details about the project.
-Yehuda presented us with the site from which we will draw the relevant information about the DNA.
+Yehuda presented us with the site ([Ensembl](https://www.ensembl.org/index.html)) from which we will draw the relevant information about the DNA.
 During the meeting, we raised questions about the realization of the project on which Yehuda had no answers.
 We agreed to meet again after Yehuda would find out more details with Prof. Moti (our biology consultant).
 
