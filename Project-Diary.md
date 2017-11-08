@@ -2,7 +2,7 @@
 ### Here we will write about all our meetings and progress in the project.
 
 ***
-_**MEETING**_<br>
+_** - MEETING**_<br>
 **Date:** 24.10.17 <br>
 **Time:** 11:00 - 11:30<br>
 **Location:** Dr. Yehuda Hassin's office at the college <br>
@@ -13,7 +13,7 @@ We decided to take the project.
 
 ***
 
-### MEETING
+_** - MEETING**_<br>
 **Date:** 29.10.17 <br>
 **Time:** 13:30 - 14:30 <br>
 **Location:** Dr. Yehuda Hassin's office at the college <br>
@@ -25,7 +25,7 @@ We agreed to meet again after Yehuda would find out more details with Prof. Moti
 
 ***
 
-### MEETING
+_** - MEETING**_<br>
 **Date:** 08.11.17 <br>
 **Time:** 10:00 - 11:30 <br>
 **Location:** Dr. Yehuda Hassin's office at the college <br>
