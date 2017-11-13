@@ -1,6 +1,6 @@
 # Welcome to our project diary!
 ### Here we will write about all our meetings and progress in the project.
-
+### Here is the link to our [calendar](https://calendar.google.com/calendar/embed?src=ofbe3kdsde039ra5vqdq53tm9s%40group.calendar.google.com&ctz=Asia%2FJerusalem)
 ***
 _**- MEETING**_<br>
 **Date:** 24.10.17 <br>
