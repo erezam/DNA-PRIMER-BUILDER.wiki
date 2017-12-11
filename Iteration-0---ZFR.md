@@ -8,7 +8,7 @@
 
 [Product Backlog] (https://github.com/erezam/DNA-PRIMER-BUILDER/issues)
 
-<a href="https://ibb.co/dM6DQG"><img src="https://preview.ibb.co/c4xbeb/task.jpg" alt="task" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>upload multiple pics</a><br />
+<a href="https://ibb.co/dM6DQG"><img src="https://preview.ibb.co/c4xbeb/task.jpg" alt="task" border="0"></a><br />
 
 ## Meeting Summaries
 on diary page (https://github.com/erezam/DNA-PRIMER-BUILDER/wiki/Project-Diary-&-Calendar)
