@@ -1,8 +1,15 @@
 # Iteration 0 - Zero Feature Release
 
 ## Iteration Goals
-- [x] Version Control
-- [ ] Create prototype #6  
+
+This document describes the develop and research process which is required to continue the project.
+Zero Feature Release - Focuses on the administrative organization and infrastructure without product supply.
+Checklist for this iteration:
+
+- [x] Looking for academic articles regarding our subject and what we want to show and create in our project.
+- [X] Write Offer report document  
+- [X] Taking care of tools and softwares in our computers that will fit our work during the project - . 
+- [X] List of issues for iterations 0,1
 
 ## Product Backlog
 
@@ -12,6 +19,9 @@
 
 ## Meeting Summaries
 on diary page (https://github.com/erezam/DNA-PRIMER-BUILDER/wiki/Project-Diary-&-Calendar)
+
+##Version Control
+[Github Repository](https://github.com/erezam/DNA-PRIMER-BUILDER)
 
 ### Process, Methods & Tools
  - pycharm 
