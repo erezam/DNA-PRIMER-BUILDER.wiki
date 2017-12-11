@@ -1,0 +1,35 @@
+# Iteration 1 - Minimum Viable Product
+
+***
+
+## Iteration Goals
+
+***
+
+In this iteration we will make most of our research.
+We will analyze statistical data of existing and proven primers, such as average GC percentage, average melting temperature, average primers lengths, etc.
+Using this information we will set the constraint ranges to our primer testing algorithm.
+We will begin building the prototype, write the functions to test the constraints of the primers, and begin writing the algorithm for cutting the primers from the DNA section.
+
+## Roles 
+
+***
+Team : Amir and Or
+* Amir - Build primers test algorithm.
+* Or - Build cutting DNA section algorithm.
+
+## Meeting Summaries
+
+***
+
+on diary page (https://github.com/erezam/DNA-PRIMER-BUILDER/wiki/Project-Diary-&-Calendar)
+
+##Version Control
+
+***
+
+[Github Repository](https://github.com/erezam/DNA-PRIMER-BUILDER)
+
+
+
+## Next [Iteration 2]()
