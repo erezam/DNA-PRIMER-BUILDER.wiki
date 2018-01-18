@@ -14,7 +14,7 @@ _**- SUMMARY - DECEMBER**_<br>
 * Adding an output folder to save all output files.
 * Finish the prototype and begin testing.
 
-
+***
 
 _**- SUMMARY - NOVEMBER**_<br>
 
