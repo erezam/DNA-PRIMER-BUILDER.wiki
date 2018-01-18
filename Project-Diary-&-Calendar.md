@@ -3,7 +3,20 @@
 ### Here is the link to our [Google Calendar](https://calendar.google.com/calendar/embed?src=ofbe3kdsde039ra5vqdq53tm9s%40group.calendar.google.com&ctz=Asia%2FJerusalem) to see full documentation of all meetings and work on the project.
 ***
 
-_**- MEETINGS SUMMARY - NOVEMBER**_<br>
+_**- SUMMARY - DECEMBER**_<br>
+
+* We held several meetings with Yehuda Hassin regarding the progress of the project (details in the calendar).
+* We continued to research and search for ranges of constraint parameters.
+* Writing the main part of the code, creating most of the methods in the algorithm for finding the primer.
+* Creating classes for Primer and Primer sets.
+* We decided to add an aspect of score to the primer sets.
+* Creating primers sets that meet current constraints, and exporting them to an output file.
+* Adding an output folder to save all output files.
+* Finish the prototype and begin testing.
+
+
+
+_**- SUMMARY - NOVEMBER**_<br>
 
 * Reading material and watching videos explaining the primer creation process, we read about various concepts related to 
   our project such as: DNA, RNA, TRANSCRIPT, PCR, PRIMER, PROBE, EXON and more.
@@ -16,7 +29,7 @@ _**- MEETINGS SUMMARY - NOVEMBER**_<br>
 
 
 ***
-_**- MEETINGS SUMMARY - OCTOBER**_<br>
+_**- SUMMARY - OCTOBER**_<br>
 In this month we had:
 * First meeting with Dr. Yehuda Hassin, Our project Leader advisor. 
   We received a general explanation on the project, including a little background in the biological field.
