@@ -2,7 +2,30 @@
 ### Here we will write about all our meetings and progress in the project.
 ### Here is the link to our [Google Calendar](https://calendar.google.com/calendar/embed?src=ofbe3kdsde039ra5vqdq53tm9s%40group.calendar.google.com&ctz=Asia%2FJerusalem) to see full documentation of all meetings and work on the project.
 ***
+_**- SUMMARY - MARCH**_<br>
 
+* We held meeting with Yehuda Hassin regarding the progress of the project, in this meeting we received 10 pairs of primers from the biologist, each one for specific gene. (details in the calendar).
+* We run our program on the 10 genes and we checked if we receving the same primers, and we write the results.
+* We made a few corrections to the code following the tests on the primers.
+* We worked on receving UTR data from the ensembl DB, We have to keep working on it next month.
+
+***
+_**- SUMMARY - FEBRUARY**_<br>
+
+* We held meeting with Yehuda Hassin regarding the progress of the project, in this meeting we received 10 pairs of primers from the biologist, each one for specific gene. the p (details in the calendar).
+* We created a configuration file with all parameters that we will check(temperature,%GC and more).
+* On this month we worked on the Alpha report, we created short video to explain the project. It was the main thing in this month.
+* We created another kind of reverse primers, this primers also "seating" on connections of exons like the forward primers.
+
+***
+_**- SUMMARY - JANUARY**_<br>
+
+* We held several meetings with Yehuda Hassin regarding the progress of the project (details in the calendar).
+* We created a configuration file with all parameters that we will check(temperature,%GC and more).
+* On this month we worked on the Alpha report, we created short video to explain the project. It was the main thing in this month.
+* We created another kind of reverse primers, this primers also "seating" on connections of exons like the forward primers.
+
+***
 _**- SUMMARY - DECEMBER**_<br>
 
 * We held several meetings with Yehuda Hassin regarding the progress of the project (details in the calendar).
