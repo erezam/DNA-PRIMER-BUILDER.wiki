@@ -25,6 +25,17 @@ _**- SUMMARY - FEBRUARY**_<br>
 * On this month we worked on the Alpha report, we created short video to explain the project. It was the main thing in this month.
 * We created another kind of reverse primers, this primers also "seating" on connections of exons like the forward primers.
 
+Here is some screenShots of the current state of our project:
+
+The user is asked to enter Gene name and specie:
+![](http://i67.tinypic.com/2qxnrjs.jpg)
+
+The program searching and create output file:
+![](http://i68.tinypic.com/a40ihf.jpg)
+
+The output file:
+
+![](http://i65.tinypic.com/140dglx.jpg)
 ***
 _**- SUMMARY - JANUARY**_<br>
 
