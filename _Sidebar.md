@@ -7,5 +7,7 @@
 
 * Materials:
    * [Project Proposal](https://github.com/erezam/DNA-PRIMER-BUILDER/wiki/Project-Proposal)
+   * [Alfa version](https://github.com/erezam/DNA-PRIMER-BUILDER/wiki/Alfa-version)
+
 
 * [Project Diary & Calendar](https://github.com/erezam/DNA-PRIMER-BUILDER/wiki/Project-Diary-&-Calendar)
