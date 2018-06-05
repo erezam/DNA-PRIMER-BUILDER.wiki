@@ -1,1 +1,1 @@
-Link to submitted version in Hebrew - [Project Proposal](https://github.com/erezam/DNA-PRIMER-BUILDER/blob/master/docs/Alfa_version.pdf)
+Link to submitted version in Hebrew - [Alfa version](https://github.com/erezam/DNA-PRIMER-BUILDER/blob/master/docs/Alfa_version.pdf)
