@@ -23,4 +23,4 @@ on diary page (https://github.com/erezam/DNA-PRIMER-BUILDER/wiki/Project-Diary-&
 
 
 
-## Next [Iteration 2]()
+## Next [Iteration 2](https://github.com/erezam/DNA-PRIMER-BUILDER/wiki/Iteration-2---Completion-of-development)
