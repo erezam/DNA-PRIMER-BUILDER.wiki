@@ -21,6 +21,19 @@ on diary page (https://github.com/erezam/DNA-PRIMER-BUILDER/wiki/Project-Diary-&
 
 [Github Repository](https://github.com/erezam/DNA-PRIMER-BUILDER)
 
+## Results in the end of the iteration:
+
+The user is asked to enter Gene name and specie:
+![](http://i67.tinypic.com/2qxnrjs.jpg)
+
+The program searching and create output file:
+![](http://i68.tinypic.com/a40ihf.jpg)
+
+The output file:
+
+![](http://i65.tinypic.com/140dglx.jpg)
+
+##Goals to next iteration:
 
 
 ## Next [Iteration 2](https://github.com/erezam/DNA-PRIMER-BUILDER/wiki/Iteration-2---Completion-of-development)
