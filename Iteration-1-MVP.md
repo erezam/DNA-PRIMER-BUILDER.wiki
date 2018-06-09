@@ -33,7 +33,13 @@ The output file:
 
 ![](http://i65.tinypic.com/140dglx.jpg)
 
-##Goals to next iteration:
-
+## Goals to next iteration:
+* Find and implement method to calculate Primer temperature accurately.
+* Receive primers from the biologist for testingץ
+* Create simple GUI.
+* Migrate from python 2.7 to python 3.6
+* Remove UTR from the CDNA sequence
+* create a configuration file with all parameters that we will check(temperature,%GC and more).
+* we need to think about new way to give a primer score
 
 ## Next [Iteration 2](https://github.com/erezam/DNA-PRIMER-BUILDER/wiki/Iteration-2---Completion-of-development)
