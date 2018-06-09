@@ -38,4 +38,4 @@ The program searching and create output file:
 The user can open the output file or finish and close the program:
 ![](http://i68.tinypic.com/2r41l52.jpg)
 
-## Next [Iteration 3]()
+## Next [Iteration 3](https://github.com/erezam/DNA-PRIMER-BUILDER/wiki/Iteration-3---Tests-and-final-report)
