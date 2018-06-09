@@ -23,10 +23,19 @@ Team : Amir and Or
 
 on diary page (https://github.com/erezam/DNA-PRIMER-BUILDER/wiki/Project-Diary-&-Calendar)
 
-##Version Control
+## Version Control
 
 [Github Repository](https://github.com/erezam/DNA-PRIMER-BUILDER)
 
-##Results in the end of the iteration:
+## Results in the end of the iteration:
+
+The user is asked to enter Gene name and specie in the GUI, the user can change the values of the condig file(Tm and GC e.g.):
+![](http://i63.tinypic.com/2im19bs.jpg)
+
+The program searching and create output file:
+![](http://i68.tinypic.com/a40ihf.jpg)
+
+The user can open the output file or finish and close the program:
+![](http://i68.tinypic.com/2r41l52.jpg)
 
 ## Next [Iteration 3]()
