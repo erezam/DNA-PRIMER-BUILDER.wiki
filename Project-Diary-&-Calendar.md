@@ -2,9 +2,15 @@
 ### Here we will write about all our meetings and progress in the project.
 ### Here is the link to our [Google Calendar](https://calendar.google.com/calendar/embed?src=ofbe3kdsde039ra5vqdq53tm9s%40group.calendar.google.com&ctz=Asia%2FJerusalem) to see full documentation of all meetings and work on the project.
 ***
+_**- SUMMARY - MAY**_<br>
+* we finish to build the GUI.
+* we finish to implement method that checking approximate palindrome.
+* we made final tests and fix some bugs.
+* we write the final report.
+* we create final video, the video briefly presents the principles of the project and presents an example of running 
 _**- SUMMARY - APRIL**_<br>
 
-* We held meeting with Yehuda Hassin regarding the progress of the project, in this meeting Yehuda told us that he had not yet received primers from the biologist, We decided to add two additional functions, one for finding plindromes within the primers - plendromes could cause the primers to fold by adhesion of nucleotides.
+* We held meeting with Yehuda Hassin regarding the progress of the project, in this meeting Yehuda told us that he had not yet received primers from the biologist, We decided to add two additional functions, one for finding plindromes within the primers - palindromes could cause the primers to fold by adhesion of nucleotides.
 In the second function, we will build a vector of nucleotide pairs and with linear regression we will calculate the temperature of the primer. When the biologist will give us enough Primers, we will use machine learning to learn the temperature that we want to aspire to.
 * In this month we deleted the UTR - a sequence of nucleotides that appear in the start and the end of the CDNA sequence.
 * We start to work on simple GUI.
