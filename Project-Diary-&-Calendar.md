@@ -7,7 +7,9 @@ _**- SUMMARY - MAY**_<br>
 * we finish to implement method that checking approximate palindrome.
 * we made final tests and fix some bugs.
 * we write the final report.
-* we create final video, the video briefly presents the principles of the project and presents an example of running 
+* we create final video, the video briefly presents the principles of the project and presents an example of running
+
+***
 _**- SUMMARY - APRIL**_<br>
 
 * We held meeting with Yehuda Hassin regarding the progress of the project, in this meeting Yehuda told us that he had not yet received primers from the biologist, We decided to add two additional functions, one for finding plindromes within the primers - palindromes could cause the primers to fold by adhesion of nucleotides.
